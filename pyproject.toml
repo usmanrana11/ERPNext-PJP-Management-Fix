@@ -1,0 +1,16 @@
+
+[project]
+name = "pjp_management"
+version = "0.0.1"
+description = "ERPNext Permanent Journey Plan Management"
+authors = [
+    {name = "Your Company", email = "info@example.com"}
+]
+dependencies = [
+    "shapely",
+    "geopy"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,21 @@
+
+{
+ "content": null,
+ "creation": "2026-05-29",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-05-29",
+ "modified_by": "Administrator",
+ "module": "PJP Management",
+ "name": "zone-map",
+ "owner": "Administrator",
+ "page_name": "zone-map",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "standard": "Yes",
+ "title": "Zone Map"
+}
